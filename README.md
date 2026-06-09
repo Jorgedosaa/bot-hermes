@@ -1,27 +1,27 @@
-# 🤖 Bot Hermes - Assistant Virtual Inteligente (Telegram + Local AI)
+# 🤖 Bot Hermes - Intelligent Virtual Assistant (Telegram + Local AI)
 
-Bot de Telegram interactivo y bilingüe concebido como un asistente virtual autónomo. El sistema está desarrollado completamente en **Python** y diseñado para ejecutarse **100% de manera local**, priorizando la privacidad de los datos y aprovechando la potencia del hardware local sin depender de suscripciones o APIs externas en la nube para el procesamiento del lenguaje.
+An interactive, bilingual Telegram bot built as an autonomous virtual assistant. Developed entirely in **Python**, the system runs **100% locally**, prioritizing data privacy and leveraging local hardware performance without relying on cloud-based subscriptions or external APIs for language processing.
 
-## 🚀 Características Principales
+## 🚀 Key Features
 
-* **Procesamiento de Lenguaje Local:** Integración nativa con **Ollama** utilizando el modelo avanzado `gemma4:e4b`, garantizando respuestas coherentes, maduras y con capacidades lógicas avanzadas.
-* **Experiencia de Usuario Fluida (Streaming UX):** Implementación de respuestas en tiempo real mediante *streaming* de texto, mitigando la latencia percibida al interactuar con modelos de lenguaje masivos en hardware local.
-* **Búsqueda en Internet en Tiempo Real (Hybrid RAG):** Filtro de intenciones inteligente que detecta de forma autónoma cuándo el usuario requiere datos actualizados (clima, noticias, actualidad) y realiza búsquedas dinámicas mediante DuckDuckGo para inyectar contexto fresco al modelo.
-* **Ruteo Bilingüe Inteligente:** Capacidad de adaptación idiomática en caliente. El bot opera por defecto en inglés, pero detecta de forma dinámica las consultas en español u otros idiomas, respondiendo de manera nativa en la misma lengua de interacción.
-* **Arquitectura Asíncrona:** Desarrollado sobre `python-telegram-bot` utilizando `asyncio` para garantizar una gestión óptima de la concurrencia y mitigar bloqueos en el hilo principal.
-* **Seguridad y Configuración:** Gestión estricta de credenciales mediante variables de entorno (`python-dotenv`) para evitar la fuga de tokens sensibles.
+* **Local Language Processing:** Native integration with **Ollama** utilizing the advanced `gemma4:e4b` model, delivering coherent, mature, and logically advanced responses.
+* **Streaming UX (Smooth User Experience):** Real-time response delivery via text streaming, significantly mitigating perceived latency when executing Large Language Models on local hardware.
+* **Real-Time Web Search (Hybrid RAG):** An intelligent intent filter that autonomously detects when the user requires updated data (weather, news, current events) and performs dynamic queries via DuckDuckGo to inject fresh context into the model.
+* **Smart Bilingual Routing:** Dynamic, on-the-fly language adaptation. The bot operates in English by default but detects Spanish or other language queries instantly, responding natively in the same interaction language.
+* **Asynchronous Architecture:** Built on top of `python-telegram-bot` leveraging `asyncio` to ensure optimal concurrency management and prevent blocking the main execution thread.
+* **Security & Configuration:** Strict credential management via environment variables (`python-dotenv`) to completely secure sensitive API tokens from being leaked.
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Tech Stack
 
-* **Lenguaje:** Python 3.10+
-* **Framework de Telegram:** `python-telegram-bot` (Asíncrono)
-* **Orquestador de IA:** `ollama` (Modelo: `gemma4:e4b`)
-* **Motor de Búsqueda:** `duckduckgo_search` (DDGS)
-* **Entorno:** Respaldado sobre Linux (Contenedores/Entornos Locales)
+* **Language:** Python 3.10+
+* **Telegram Framework:** `python-telegram-bot` (Asynchronous)
+* **AI Orchestrator:** `ollama` (Model: `gemma4:e4b`)
+* **Search Engine:** `duckduckgo_search` (DDGS)
+* **Environment:** Backed on Linux (Containers / Local Environments)
 
-## 📦 Instalación y Configuración Local
+## 📦 Local Installation & Setup
 
-1. **Clonar el repositorio:**
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/Jorgedosaa/bot-hermes.git](https://github.com/Jorgedosaa/bot-hermes.git)
    cd bot-hermes
