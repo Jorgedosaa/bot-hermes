@@ -2,7 +2,7 @@ import os
 import time
 from datetime import datetime
 import ollama
-from ddgs import DDGS
+from duckduckgo_search import DDGS
 from telegram import Update
 from telegram.error import RetryAfter
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
